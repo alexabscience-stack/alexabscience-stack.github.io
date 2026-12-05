@@ -1,4 +1,4 @@
-const VERSION = "855de1a251eb", CACHE = "horta-app-" + VERSION;
+const VERSION = "e9634d6554a6", CACHE = "horta-app-" + VERSION;
 const esCacheApp = n => n === "horta-app" || n.indexOf("horta-app-") === 0;
 const SIN_CACHE = {match:async () => undefined, put:async () => {}, keys:async () => [], delete:async () => false};
 async function miCache(){ return (await caches.has(CACHE)) ? caches.open(CACHE) : SIN_CACHE; }
